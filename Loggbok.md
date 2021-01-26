@@ -5,7 +5,9 @@
 Idag har jag lagt upp länkar och filer till dokumentation i mitt repo. Jag har skapat en grov planering, skrivit en beskrivning av projektet och förberett för en framtida JavaDoc samt ett Post Mortem.
 
 Nästa lektion ska jag börja skriva kod, med fokus på att bygga upp de klasser jag tror att projektet kommer behöva med de grundläggande egenskaper som de behöver.
+
 ### 26/01/2021
+Idag har jag skapat klasser för länkarna och scenerna till soloäventyret samt påbörjat arbetet med GUI:n. Jag har även skrivit JavaDoc för de klasserna jag skapat. Nästa lektion ska jag fortsätta jobbet med GUI:n och skapa en Controller-klass.
 
 ## Vecka 5
 ### 01/02/2021
