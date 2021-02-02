@@ -14,6 +14,7 @@ Idag har jag skapat klasser för länkarna och scenerna till soloäventyret samt
 Idag gjorde jag klart Viewens layout, jobbade på lite JavaDoc och började jobba på en Controller- och en Model-klass. Nästa gång ska jag jobba vidare på min Controller-klass och min databas-klass för att kunna visa soloäventyret i Viewen.
 
 ### 02/02/2021
+Idag har jag jobbat på en klass för att hantera kopplingen till databasen. Nästa gång ska jag jobba på att läsa datan som krävs till Viewen.
 
 ## Vecka 6
 ### 8/02/2021
