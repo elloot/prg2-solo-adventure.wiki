@@ -18,6 +18,8 @@ Idag har jag jobbat på en klass för att hantera kopplingen till databasen. Nä
 
 ## Vecka 6
 ### 8/02/2021
+Idag har jag gjort soloäventyret spelbart! Jag lade till en `ActionListener` på confirm-knappen som uppdaterar Viewen med nästa scen i äventyret och tillhörande länkar. Under arbetet insåg jag att jag inte behövde använda någon loop som körs tills spelaren kommit till den sista scenen då det är spelarens knapptryckningar som driver spelet framåt. Det jag ska göra nästa gång är att skapa en editor till soloäventyret samt göra förhindra att jag får en massa `NullPointerException`s när spelaren kommit till en av slutscenerna.
+
 ### 9/02/2021
 
 ## Vecka 7
