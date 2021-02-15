@@ -25,4 +25,6 @@ Idag har jag börjat jobba på GUI:t för editorn till soloäventyret. Jag tror 
 
 ## Vecka 7
 ### 15/02/2021
+Idag har jag designat ett bättre UI till editorn och börjat jobba på att kunna lägga till scener. Jag har skapat metoder som kontrollerar om det går att lägga till en scen. Härnäst ska jag skicka scen-datan till min databashanterare för att lägga till scenen i databasen.
+
 ### 16/02/2021
