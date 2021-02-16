@@ -28,3 +28,4 @@ Idag har jag börjat jobba på GUI:t för editorn till soloäventyret. Jag tror 
 Idag har jag designat ett bättre UI till editorn och börjat jobba på att kunna lägga till scener. Jag har skapat metoder som kontrollerar om det går att lägga till en scen. Härnäst ska jag skicka scen-datan till min databashanterare för att lägga till scenen i databasen.
 
 ### 16/02/2021
+Idag har jag jobbat på ett bättre system för att lägga till scener. Det är nu tydligare hur man ska göra och databasen sköter id-hanteringen. Jag har också gjort så att vissa fönster inte går att skriva i för att förtydliga deras funktioner. Vidare har jag jobbat på att visa vilka stories som finns att ändra på i editorn. Nästa lektion ska jag jobba vidare på att visa scener och länkar i editorn.
