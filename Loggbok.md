@@ -30,5 +30,5 @@ Idag har jag designat ett bättre UI till editorn och börjat jobba på att kunn
 ### 16/02/2021
 Idag har jag jobbat på ett bättre system för att lägga till scener. Det är nu tydligare hur man ska göra och databasen sköter id-hanteringen. Jag har också gjort så att vissa fönster inte går att skriva i för att förtydliga deras funktioner. Vidare har jag jobbat på att visa vilka stories som finns att ändra på i editorn. Nästa lektion ska jag jobba vidare på att visa scener och länkar i editorn.
 
-### 16/02/2021
+### 18/02/2021
 Idag har jag jobbat på att visa alla scener och tillhörande länkar i editorn. Numera visas scenerna och länkarna korrekt, utan att man får fel när en scen t.ex inte har några länkar. Jag lade även till några hjälpmetoder för att hålla abstraktionsnivån jämn i koden och fixade en bugg som gjorde att en scens id inte hämtades korrekt från databasen. Nästa gång ska jag jobba på att lägga till länkar.
