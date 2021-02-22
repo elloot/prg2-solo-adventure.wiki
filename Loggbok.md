@@ -32,3 +32,7 @@ Idag har jag jobbat på ett bättre system för att lägga till scener. Det är 
 
 ### 18/02/2021
 Idag har jag jobbat på att visa alla scener och tillhörande länkar i editorn. Numera visas scenerna och länkarna korrekt, utan att man får fel när en scen t.ex inte har några länkar. Jag lade även till några hjälpmetoder för att hålla abstraktionsnivån jämn i koden och fixade en bugg som gjorde att en scens id inte hämtades korrekt från databasen. Nästa gång ska jag jobba på att lägga till länkar.
+
+## Vecka 8
+### 22/02/2021
+Idag har jag jobbat på att visa rätt data i LinkCreationGUI:en. Man kan nu välja target scene och se vilken scen man kommer skapa länken från. Nästa lektion ska jag göra så att man kan lägga till en länk samt göra så att man kan ta bort länkar och scener.
