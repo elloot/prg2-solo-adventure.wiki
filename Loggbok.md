@@ -36,3 +36,6 @@ Idag har jag jobbat på att visa alla scener och tillhörande länkar i editorn.
 ## Vecka 8
 ### 22/02/2021
 Idag har jag jobbat på att visa rätt data i LinkCreationGUI:en. Man kan nu välja target scene och se vilken scen man kommer skapa länken från. Nästa lektion ska jag göra så att man kan lägga till en länk samt göra så att man kan ta bort länkar och scener.
+
+### 23/02/2021
+Idag har jag lagt till möjligheten att kunna lägga till länkar samt att kunna ta bort dem, scener och tillhörande länkar. Jag har även refaktoriserat koden lite och fixat diverse buggar, bland annat null pointer exceptions och att fel text visades vid ett tillfälle.
