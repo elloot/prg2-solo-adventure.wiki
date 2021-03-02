@@ -18,15 +18,23 @@ Objektorienterad programmering har jag jobbat med då det lämpar sig väldigt b
 
 Databasen använde jag för att ha ett stukturerat sätt att spara länkarna och scenerna. Eftersom soloäventyret skulle vara redigerbart och för att det lättare skulle gå att flytta mellan olika enheter passade det bra att spara det i en databas, istället för till exempel i minnet eller i en textfil. Det är lättare att ha en databas som man kan nå dynamiskt via internet än att ha en textfil som måste transporteras mellan datorer. Det är dessutom lättare att hålla en bra struktur i sin datalagring i en databas. I MySQL (den databas som användes) finns det tydliga datatyper som gör det enkelt att läsa in datan i ett hårt typat språk som Java. Det är även bra att kunna dela upp varje del av modellen som behöver sparas (scener och länkar) i olika tabeller. En tabell blir i det fallet som en klass i Java, vilket underlättar arbetet med att läsa in datan i programmet när det körs.
 
-GUI:t jag skapade krävdes för att användaren överhuvudtaget skulle kunna spela soloäventyret.
+GUI:t jag skapade krävdes för att användaren överhuvudtaget skulle kunna spela soloäventyret. Det hade för uppgift att, som alla andra GUI:n, visa data för användaren och låta den interagera med programmet. Jag byggde GUI:t i Swing då det är ett enkelt ramverk som är något begränsat men duger gott till ett soloäventyr. Det krävs inga avancerade funktioner för att kunna visa en textruta med information om den nuvarande scenen och en dropdown med valen användaren kan göra. När det kom till editorn blev det lite klurigare att jobba i Swing då det är något begränsande. Jag behövde till exempel skapa nya fönster för att ge användaren möjlighet att skapa länkar, men att använda Swing vara ändå det bästa alternativet då jag skrev programmet i Java och jobbade i IntelliJ som har en inbyggd editor till Swing.
+
+Min planering till det här projektet blev inte jättebra. Jag hade en grundläggande tanke kring vilka bitar jag skulle behöva till projektet och när jag skulle behöva vara klar med dem, men jag skapade ingen detaljerad planering. Den bestod egentligen av övergripande mål som var ganska svåra att uppnå. Jag hade till exempel "Skapa en klass för en Controller" som en punkt i min planering, något som är ganska svårt att "checka av". Man blir aldrig riktigt klar med en klass och det finns alltid saker man ändrar i den när man bygger vidare på projektet. På grund av detta hade jag ofta kvar saker jag skulle ha gjort en vecka tidigare kvar på min planering för den nuvarande veckan och det blev svårt att följa hur jag egentligen låg till. Jag har tidigare lärt mig att det är viktigt att skapa en bra planering som har tydliga och lättmätta delmål, men eftersom vi precis blivit klara med ett väldigt liknande projekt innan denna uppgift kände jag att jag inte behövde någon detaljerad planering. Detta visade sig vara fel och jag fick under projektets gång justera min planering flertalet gånger och visste aldrig riktigt om jag kunde säga att jag var klar med det jag skulle ha gjort eller inte. Detta ska jag förbättra i kommande projekt.
+
+För att testa mitt soloäventyr spelade jag själv igenom det och lät kompisar testa både det och editorn. Genom dessa tester upptäckte jag diverse buggar som jag annars inte vetat om. Till exempel fick jag ett `null`-fel när jag kom till en av slutscenerna i äventyret, då programmet försökte läsa in länkar till en scen som inte hade några länkar. Detta kunde jag då genom testerna upptäcka och enkelt lösa, vilket var bra då det hade försämrat användarupplevelsen märkbart.
 
 ### Positiva erfarenheter
 
 > Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
 
+Något som gick bra i mitt projekt var arbetandet med OOP och MVC. Jag hade god förförståelse för både MVC och OOP, vilket gjorde det lätt för mig att bygga upp ett system som använde dessa. Min förförstålse gjorde det även lätt för mig att hitta hjälp på internet då jag körde fast och jag hade aldrig särskilt svårt att bygga vidare på mina kunskaper. En stor anledning till att något går bra i ett större projekt är ofta att man sedan tidigare lärt sig grunderna till den teknik man ska använda, vilket gör det lättare att fokusera på de nya utmaningarna som uppstår längs vägen. Jag hade ganska bra koll på MVC och OOP sedan tidigare, vilket gjorde att jag kunde fokusera på att skriva läsbar kod och fundera ut hur jag skulle strukturera min databas-klass.
+
 ### Negativa erfarenheter
 
 > Här beskriver du det som du anser har gått mindre bra med ditt projekt och analyserar hur du kan undvika detta i framtida projekt.
+
+Jag har redan beskrivit hur min planering gick dåligt. 
 
 ### Sammanfattning
 
